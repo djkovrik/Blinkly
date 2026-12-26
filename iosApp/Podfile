@@ -10,4 +10,5 @@ target 'iosApp' do
   pod 'FirebaseFirestore', '11.8.0'
   pod 'GoogleSignIn'
   pod 'YandexMobileAds', '8.1.0'
+  pod 'BigoADSYandexMobileAdsAdapters', '5.0.6.1'
 end

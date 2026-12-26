@@ -249,6 +249,8 @@ dependencies {
     implementation(libs.android.firebase.analytics)
     implementation(libs.android.firebase.crashlytics)
 
+    implementation(libs.lib.yandex.mediation.bigoads)
+
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.splash)
     implementation(libs.lib.alarmee)

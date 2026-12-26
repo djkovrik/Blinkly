@@ -1223,6 +1223,10 @@ PODS:
     - AppMetricaLog (= 6.3.0)
   - AppMetricaSynchronization (6.3.0):
     - AppMetricaLogSwift (= 6.3.0)
+  - BigoADS (5.0.6)
+  - BigoADSYandexMobileAdsAdapters (5.0.6.1):
+    - BigoADS (~> 5.0.6)
+    - YandexMobileAds (~> 8.1.0)
   - BoringSSL-GRPC (0.0.36):
     - BoringSSL-GRPC/Implementation (= 0.0.36)
     - BoringSSL-GRPC/Interface (= 0.0.36)
@@ -1454,6 +1458,7 @@ PODS:
     - AppMetricaLibraryAdapter (~> 6.3.0)
 
 DEPENDENCIES:
+  - BigoADSYandexMobileAdsAdapters (= 5.0.6.1)
   - FirebaseAnalytics/WithoutAdIdSupport (= 11.8.0)
   - FirebaseAuth (= 11.8.0)
   - FirebaseCrashlytics (= 11.8.0)
@@ -1485,6 +1490,8 @@ SPEC REPOS:
     - AppMetricaProtobufUtils
     - AppMetricaStorageUtils
     - AppMetricaSynchronization
+    - BigoADS
+    - BigoADSYandexMobileAdsAdapters
     - BoringSSL-GRPC
     - FirebaseAnalytics
     - FirebaseAppCheckInterop
@@ -1538,6 +1545,8 @@ SPEC CHECKSUMS:
   AppMetricaProtobufUtils: f3bfe7f36e3d0b00552398e0c06bd2af515800dd
   AppMetricaStorageUtils: 658dc0cd262a94c0a4ce450af11a50aef0809a82
   AppMetricaSynchronization: d629fdefd72af0bb7768ae4d32fb107c42662811
+  BigoADS: 2aea8022bb285ebc1794ab2312858b5062a3a113
+  BigoADSYandexMobileAdsAdapters: 07d62788f5f2ec147930cf3000631ff0ff2489b9
   BoringSSL-GRPC: ca6a8e5d04812fce8ffd6437810c2d46f925eaeb
   FirebaseAnalytics: 4fd42def128146e24e480e89f310e3d8534ea42b
   FirebaseAppCheckInterop: 06fe5a3799278ae4667e6c432edd86b1030fa3df
@@ -1568,6 +1577,6 @@ SPEC CHECKSUMS:
   RecaptchaInterop: 7d1a4a01a6b2cb1610a47ef3f85f0c411434cb21
   YandexMobileAds: 47d9d0ce6705e79e3801138e8c1d9898e4c79a51
 
-PODFILE CHECKSUM: 7790c8093092979f7f5eb9e0fc8cff4797cd5d24
+PODFILE CHECKSUM: 237c28d584f5be570a16151604b3e05702283a12
 
 COCOAPODS: 1.16.2
