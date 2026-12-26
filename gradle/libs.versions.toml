@@ -50,7 +50,6 @@ google-services = "4.5.0"
 firebase-crashlytics-plugin = "3.0.7"
 yandex-ads = "8.1.0"
 yandex-bigoads = "5.7.0.1"
-yandex-mintegral = "17.0.41.1"
 
 [libraries]
 
@@ -90,7 +89,6 @@ ark-essenty = { module = "com.arkivanov.essenty:lifecycle", version.ref = "essen
 lib-kermit = { module = "co.touchlab:kermit", version.ref = "kermit" }
 lib-yandex-mobileads-compose = { module = "com.yandex.ads.multiplatform:mobileads-compose", version.ref = "yandex-ads" }
 lib-yandex-mediation-bigoads = { module = "com.yandex.ads.mediation:mobileads-bigoads", version.ref = "yandex-bigoads" }
-lib-yandex-mediation-mintegral = { module = "com.yandex.ads.mediation:mobileads-mintegral", version.ref = "yandex-mintegral" }
 lib-alarmee = { group = "io.github.tweener", name = "alarmee", version.ref = "alarmee" }
 lib-moko-permissions = { group = "dev.icerock.moko", name = "permissions", version.ref = "moko-permissions" }
 lib-moko-permissions-compose = { group = "dev.icerock.moko", name = "permissions-compose", version.ref = "moko-permissions" }
