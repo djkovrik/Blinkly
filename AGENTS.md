@@ -21,7 +21,7 @@ Product areas:
 Core stack:
 - Kotlin Multiplatform
 - Compose Multiplatform
-- Yandex Mobile Ads Compose Multiplatform SDK for contextual inline banners
+- Yandex Mobile Ads Compose Multiplatform SDK for contextual inline banners, with BIGO Ads and Mintegral mediation adapters in `androidApp` and `iosApp/Podfile`. Match each platform's adapter versions to the native Yandex SDK when upgrading. Configure networks in Yandex mediation without adding partner initialization to shared code.
 - Decompose for component architecture and navigation
 - MVIKotlin for stateful feature logic
 - SQLDelight for persistence
